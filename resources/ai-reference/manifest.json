@@ -196,7 +196,7 @@
         "stages": {
           "runtime": {
             "pass": true,
-            "at": "2026-11-23T16:27:53.882Z",
+            "at": "2026-11-30T17:22:51.256Z",
             "note": "已进入世界并截图：.dev-userdata/client-gate/fabric-1.20.1.png"
           },
           "load": {
@@ -515,7 +515,7 @@
         "stages": {
           "runtime": {
             "pass": true,
-            "at": "2026-11-23T16:37:38.859Z",
+            "at": "2026-11-30T17:27:38.837Z",
             "note": "已进入世界并截图：.dev-userdata/client-gate/forge-1.20.1.png"
           },
           "load": {
@@ -1026,7 +1026,7 @@
         "stages": {
           "runtime": {
             "pass": true,
-            "at": "2026-11-23T16:30:29.880Z",
+            "at": "2026-11-30T17:24:37.847Z",
             "note": "已进入世界并截图：.dev-userdata/client-gate/fabric-1.21.11.png"
           },
           "load": {
@@ -1215,7 +1215,7 @@
         "stages": {
           "runtime": {
             "pass": true,
-            "at": "2026-11-23T16:40:06.745Z",
+            "at": "2026-11-30T17:29:34.021Z",
             "note": "已进入世界并截图：.dev-userdata/client-gate/neoforge-1.21.11.png"
           },
           "load": {
@@ -1255,7 +1255,7 @@
         "stages": {
           "runtime": {
             "pass": true,
-            "at": "2026-11-23T16:31:52.924Z",
+            "at": "2026-11-30T17:25:35.032Z",
             "note": "已进入世界并截图：.dev-userdata/client-gate/fabric-26.3.png"
           },
           "load": {
@@ -1328,7 +1328,7 @@
         "stages": {
           "runtime": {
             "pass": true,
-            "at": "2026-11-23T16:42:15.099Z",
+            "at": "2026-11-30T17:31:15.053Z",
             "note": "已进入世界并截图：.dev-userdata/client-gate/neoforge-26.3.png"
           },
           "load": {
