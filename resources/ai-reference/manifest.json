@@ -177,7 +177,7 @@
       "mapping": "yarn",
       "jdk": 17,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:01:50.430Z",
+      "verifiedAt": "2026-12-28T12:04:49.203Z",
       "driftRisk": "low",
       "note": "M7 active path; Fabric loader rolling releases require periodic re-probe",
       "templatePin": {
@@ -192,7 +192,7 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:01:50.430Z",
+        "lastVerifiedAt": "2026-12-28T12:04:49.203Z",
         "stages": {
           "runtime": {
             "pass": true,
@@ -205,7 +205,7 @@
           },
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:01:50.430Z"
+            "at": "2026-12-28T12:04:49.203Z"
           }
         }
       }
@@ -218,7 +218,7 @@
       "mapping": "yarn",
       "jdk": 17,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:00:21.298Z",
+      "verifiedAt": "2026-12-28T12:02:41.518Z",
       "driftRisk": "high",
       "note": "M23: legacy 版本已纳入矩阵（loom 1.4-SNAPSHOT / 编译目标 Java 8，宿主 JDK 17+）",
       "templatePin": {
@@ -233,11 +233,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:00:21.298Z",
+        "lastVerifiedAt": "2026-12-28T12:02:41.518Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:00:21.298Z"
+            "at": "2026-12-28T12:02:41.518Z"
           }
         }
       }
@@ -250,7 +250,7 @@
       "mapping": "yarn",
       "jdk": 17,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:01:02.235Z",
+      "verifiedAt": "2026-12-28T12:03:38.392Z",
       "driftRisk": "medium",
       "note": "M23: 脚手架已适配全版本矩阵，待探针验证",
       "templatePin": {
@@ -265,11 +265,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:01:02.235Z",
+        "lastVerifiedAt": "2026-12-28T12:03:38.392Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:01:02.235Z"
+            "at": "2026-12-28T12:03:38.392Z"
           }
         }
       }
@@ -282,7 +282,7 @@
       "mapping": "yarn",
       "jdk": 17,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:01:34.313Z",
+      "verifiedAt": "2026-12-28T12:04:26.259Z",
       "driftRisk": "medium",
       "note": "M23: 脚手架已适配全版本矩阵，待探针验证",
       "templatePin": {
@@ -297,11 +297,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:01:34.313Z",
+        "lastVerifiedAt": "2026-12-28T12:04:26.259Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:01:34.313Z"
+            "at": "2026-12-28T12:04:26.259Z"
           }
         }
       }
@@ -314,7 +314,7 @@
       "mapping": "yarn",
       "jdk": 17,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:02:27.649Z",
+      "verifiedAt": "2026-12-28T12:05:40.416Z",
       "driftRisk": "medium",
       "note": "M23: 脚手架已适配全版本矩阵，待探针验证",
       "templatePin": {
@@ -329,11 +329,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:02:27.649Z",
+        "lastVerifiedAt": "2026-12-28T12:05:40.416Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:02:27.649Z"
+            "at": "2026-12-28T12:05:40.416Z"
           }
         }
       }
@@ -346,7 +346,7 @@
       "mapping": "yarn",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:03:06.725Z",
+      "verifiedAt": "2026-12-28T12:06:51.744Z",
       "driftRisk": "medium",
       "note": "M23: 脚手架已适配全版本矩阵，待探针验证",
       "templatePin": {
@@ -361,11 +361,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:03:06.725Z",
+        "lastVerifiedAt": "2026-12-28T12:06:51.744Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:03:06.725Z"
+            "at": "2026-12-28T12:06:51.744Z"
           }
         }
       }
@@ -378,7 +378,7 @@
       "mapping": "yarn",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:03:22.875Z",
+      "verifiedAt": "2026-12-28T12:07:25.470Z",
       "driftRisk": "medium",
       "note": "M23: 脚手架已适配全版本矩阵，待探针验证",
       "templatePin": {
@@ -393,7 +393,7 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:03:22.875Z",
+        "lastVerifiedAt": "2026-12-28T12:07:25.470Z",
         "stages": {
           "load": {
             "pass": true,
@@ -401,7 +401,7 @@
           },
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:03:22.875Z"
+            "at": "2026-12-28T12:07:25.470Z"
           }
         }
       }
@@ -438,7 +438,7 @@
       "mapping": "mojang_official",
       "jdk": 17,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:10:41.865Z",
+      "verifiedAt": "2026-12-28T12:16:47.040Z",
       "driftRisk": "medium",
       "note": "M23: 脚手架已适配全版本矩阵，待探针验证",
       "templatePin": {
@@ -451,11 +451,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:10:41.865Z",
+        "lastVerifiedAt": "2026-12-28T12:16:47.040Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:10:41.865Z"
+            "at": "2026-12-28T12:16:47.040Z"
           }
         }
       }
@@ -468,7 +468,7 @@
       "mapping": "mojang_official",
       "jdk": 17,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:11:46.026Z",
+      "verifiedAt": "2026-12-28T12:18:18.051Z",
       "driftRisk": "medium",
       "note": "M23: 脚手架已适配全版本矩阵，待探针验证",
       "templatePin": {
@@ -481,11 +481,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:11:46.026Z",
+        "lastVerifiedAt": "2026-12-28T12:18:18.051Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:11:46.026Z"
+            "at": "2026-12-28T12:18:18.051Z"
           }
         }
       }
@@ -498,7 +498,7 @@
       "mapping": "mojang_official",
       "jdk": 17,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:12:00.283Z",
+      "verifiedAt": "2026-12-28T12:18:38.261Z",
       "driftRisk": "low",
       "note": "M7 active path; Forge 47.x promoted releases tracked via maven.minecraftforge.net",
       "templatePin": {
@@ -511,7 +511,7 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:12:00.283Z",
+        "lastVerifiedAt": "2026-12-28T12:18:38.261Z",
         "stages": {
           "runtime": {
             "pass": true,
@@ -524,7 +524,7 @@
           },
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:12:00.283Z"
+            "at": "2026-12-28T12:18:38.261Z"
           }
         }
       }
@@ -537,7 +537,7 @@
       "mapping": "mojang_official",
       "jdk": 17,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:13:07.812Z",
+      "verifiedAt": "2026-12-28T12:20:20.151Z",
       "driftRisk": "medium",
       "note": "M23: 脚手架已适配全版本矩阵，待探针验证",
       "templatePin": {
@@ -550,11 +550,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:13:07.812Z",
+        "lastVerifiedAt": "2026-12-28T12:20:20.151Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:13:07.812Z"
+            "at": "2026-12-28T12:20:20.151Z"
           }
         }
       }
@@ -567,7 +567,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:13:17.276Z",
+      "verifiedAt": "2026-12-28T12:20:33.740Z",
       "driftRisk": "medium",
       "note": "M23: 脚手架已适配全版本矩阵，待探针验证",
       "templatePin": {
@@ -580,7 +580,7 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:13:17.276Z",
+        "lastVerifiedAt": "2026-12-28T12:20:33.740Z",
         "stages": {
           "load": {
             "pass": true,
@@ -588,7 +588,7 @@
           },
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:13:17.276Z"
+            "at": "2026-12-28T12:20:33.740Z"
           }
         }
       }
@@ -601,7 +601,7 @@
       "mapping": "mojang_official",
       "jdk": 17,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:13:54.793Z",
+      "verifiedAt": "2026-12-28T12:21:21.470Z",
       "driftRisk": "medium",
       "note": "XV-01: 模板 EventBusSubscriber 已按 FML 2.x（1.20.4）改用 Mod.EventBusSubscriber 嵌套类，待真实模板（含客户端订阅类）编译验证后恢复 green",
       "templatePin": {
@@ -614,7 +614,7 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:13:54.793Z",
+        "lastVerifiedAt": "2026-12-28T12:21:21.470Z",
         "stages": {
           "load": {
             "pass": true,
@@ -622,7 +622,7 @@
           },
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:13:54.793Z"
+            "at": "2026-12-28T12:21:21.470Z"
           }
         }
       }
@@ -635,7 +635,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:14:44.413Z",
+      "verifiedAt": "2026-12-28T12:22:26.081Z",
       "driftRisk": "medium",
       "note": "M23: 脚手架已适配全版本矩阵，待探针验证",
       "templatePin": {
@@ -648,11 +648,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:14:44.413Z",
+        "lastVerifiedAt": "2026-12-28T12:22:26.081Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:14:44.413Z"
+            "at": "2026-12-28T12:22:26.081Z"
           }
         }
       }
@@ -665,7 +665,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:14:58.082Z",
+      "verifiedAt": "2026-12-28T12:22:43.842Z",
       "driftRisk": "low",
       "note": "M7 active path; NeoForge 21.1 releases tracked via maven.neoforged.net",
       "templatePin": {
@@ -678,7 +678,7 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:14:58.082Z",
+        "lastVerifiedAt": "2026-12-28T12:22:43.842Z",
         "stages": {
           "load": {
             "pass": true,
@@ -686,7 +686,7 @@
           },
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:14:58.082Z"
+            "at": "2026-12-28T12:22:43.842Z"
           }
         }
       }
@@ -699,7 +699,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:15:51.700Z",
+      "verifiedAt": "2026-12-28T12:23:55.354Z",
       "driftRisk": "high",
       "note": "transition version, diff only",
       "templatePin": {
@@ -712,11 +712,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:15:51.700Z",
+        "lastVerifiedAt": "2026-12-28T12:23:55.354Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:15:51.700Z"
+            "at": "2026-12-28T12:23:55.354Z"
           }
         }
       }
@@ -729,7 +729,7 @@
       "mapping": "yarn",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:04:23.133Z",
+      "verifiedAt": "2026-12-28T12:08:44.309Z",
       "driftRisk": "medium",
       "note": "V-01：坐标已按 Fabric Maven metadata 登记（yarn 1.21.4+build.8 / fabric-api 0.119.4+1.21.4 / loom 1.10.5），真机构建验证未完成，registeredButInactive，向导标「待验证」",
       "templatePin": {
@@ -744,11 +744,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:04:23.133Z",
+        "lastVerifiedAt": "2026-12-28T12:08:44.309Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:04:23.133Z"
+            "at": "2026-12-28T12:08:44.309Z"
           }
         }
       }
@@ -761,7 +761,7 @@
       "mapping": "yarn",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:05:00.553Z",
+      "verifiedAt": "2026-12-28T12:09:36.960Z",
       "driftRisk": "medium",
       "note": "V-01：坐标已按 Fabric Maven metadata 登记（yarn 1.21.5+build.1 / fabric-api 0.128.2+1.21.5 / loom 1.10.5），真机构建验证未完成，registeredButInactive，向导标「待验证」",
       "templatePin": {
@@ -776,11 +776,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:05:00.553Z",
+        "lastVerifiedAt": "2026-12-28T12:09:36.960Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:05:00.553Z"
+            "at": "2026-12-28T12:09:36.960Z"
           }
         }
       }
@@ -793,7 +793,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:17:03.947Z",
+      "verifiedAt": "2026-12-28T12:25:25.523Z",
       "driftRisk": "medium",
       "note": "V-01：NeoForge 21.4.158（Prism meta 镜像官方 maven，2026-10）；ModDevGradle 2.0.147。官方 maven 本机不可达，真机构建验证未完成，registeredButInactive，向导标「待验证」",
       "templatePin": {
@@ -806,11 +806,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:17:03.947Z",
+        "lastVerifiedAt": "2026-12-28T12:25:25.523Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:17:03.947Z"
+            "at": "2026-12-28T12:25:25.523Z"
           }
         }
       }
@@ -823,7 +823,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:17:58.736Z",
+      "verifiedAt": "2026-12-28T12:26:35.087Z",
       "driftRisk": "medium",
       "note": "V-01：NeoForge 21.5.98（Prism meta 镜像官方 maven，2026-10）；ModDevGradle 2.0.147。官方 maven 本机不可达，真机构建验证未完成，registeredButInactive，向导标「待验证」",
       "templatePin": {
@@ -836,11 +836,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:17:58.736Z",
+        "lastVerifiedAt": "2026-12-28T12:26:35.087Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:17:58.736Z"
+            "at": "2026-12-28T12:26:35.087Z"
           }
         }
       }
@@ -853,7 +853,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:06:12.563Z",
+      "verifiedAt": "2026-12-28T12:10:39.319Z",
       "driftRisk": "medium",
       "note": "坐标按官方 fabric-example-mod 1.21.6 分支核对：映射已改为 Mojang 官方映射（net.fabricmc.fabric-loom-remap + loom.officialMojangMappings，官方不再声明 yarn_mappings），loader 0.20.1 / fabric-api 0.128.2+1.21.6 / loom 1.19-SNAPSHOT / Gradle 9.8.2。真机验证未完成。",
       "templatePin": {
@@ -867,11 +867,11 @@
         "templateCount": 6,
         "verifiedCount": 6,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:06:12.563Z",
+        "lastVerifiedAt": "2026-12-28T12:10:39.319Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:06:12.563Z"
+            "at": "2026-12-28T12:10:39.319Z"
           }
         }
       }
@@ -884,7 +884,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:06:47.220Z",
+      "verifiedAt": "2026-12-28T12:11:25.470Z",
       "driftRisk": "medium",
       "note": "坐标按官方 fabric-example-mod 1.21.7 分支核对：映射已改为 Mojang 官方映射（net.fabricmc.fabric-loom-remap + loom.officialMojangMappings，官方不再声明 yarn_mappings），loader 0.20.1 / fabric-api 0.129.0+1.21.7 / loom 1.19-SNAPSHOT / Gradle 9.8.2。真机验证未完成。",
       "templatePin": {
@@ -898,11 +898,11 @@
         "templateCount": 6,
         "verifiedCount": 6,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:06:47.220Z",
+        "lastVerifiedAt": "2026-12-28T12:11:25.470Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:06:47.220Z"
+            "at": "2026-12-28T12:11:25.470Z"
           }
         }
       }
@@ -915,7 +915,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:07:20.098Z",
+      "verifiedAt": "2026-12-28T12:12:09.619Z",
       "driftRisk": "medium",
       "note": "坐标按官方 fabric-example-mod 1.21.8 分支核对：映射已改为 Mojang 官方映射（net.fabricmc.fabric-loom-remap + loom.officialMojangMappings，官方不再声明 yarn_mappings），loader 0.20.1 / fabric-api 0.136.1+1.21.8 / loom 1.19-SNAPSHOT / Gradle 9.8.2。真机验证未完成。",
       "templatePin": {
@@ -929,11 +929,11 @@
         "templateCount": 6,
         "verifiedCount": 6,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:07:20.098Z",
+        "lastVerifiedAt": "2026-12-28T12:12:09.619Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:07:20.098Z"
+            "at": "2026-12-28T12:12:09.619Z"
           }
         }
       }
@@ -946,7 +946,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:07:54.771Z",
+      "verifiedAt": "2026-12-28T12:12:57.561Z",
       "driftRisk": "medium",
       "note": "坐标按官方 fabric-example-mod 1.21.9 分支核对：映射已改为 Mojang 官方映射（net.fabricmc.fabric-loom-remap + loom.officialMojangMappings，官方不再声明 yarn_mappings），loader 0.20.1 / fabric-api 0.134.1+1.21.9 / loom 1.19-SNAPSHOT / Gradle 9.8.2。真机验证未完成。",
       "templatePin": {
@@ -960,11 +960,11 @@
         "templateCount": 6,
         "verifiedCount": 6,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:07:54.771Z",
+        "lastVerifiedAt": "2026-12-28T12:12:57.561Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:07:54.771Z"
+            "at": "2026-12-28T12:12:57.561Z"
           }
         }
       }
@@ -977,7 +977,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:08:27.804Z",
+      "verifiedAt": "2026-12-28T12:13:43.501Z",
       "driftRisk": "medium",
       "note": "坐标按官方 fabric-example-mod 1.21.10 分支核对：映射已改为 Mojang 官方映射（net.fabricmc.fabric-loom-remap + loom.officialMojangMappings，官方不再声明 yarn_mappings），loader 0.20.1 / fabric-api 0.138.4+1.21.10 / loom 1.19-SNAPSHOT / Gradle 9.8.2。真机验证未完成。",
       "templatePin": {
@@ -991,11 +991,11 @@
         "templateCount": 6,
         "verifiedCount": 6,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:08:27.804Z",
+        "lastVerifiedAt": "2026-12-28T12:13:43.501Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:08:27.804Z"
+            "at": "2026-12-28T12:13:43.501Z"
           }
         }
       }
@@ -1008,7 +1008,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:08:53.009Z",
+      "verifiedAt": "2026-12-28T12:14:17.330Z",
       "driftRisk": "medium",
       "note": "坐标按官方 fabric-example-mod 1.21.11 分支核对：映射已改为 Mojang 官方映射（net.fabricmc.fabric-loom-remap + loom.officialMojangMappings，官方不再声明 yarn_mappings），loader 0.20.1 / fabric-api 0.141.6+1.21.11 / loom 1.19-SNAPSHOT / Gradle 9.8.2。真机验证未完成。",
       "templatePin": {
@@ -1022,7 +1022,7 @@
         "templateCount": 6,
         "verifiedCount": 6,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:08:53.009Z",
+        "lastVerifiedAt": "2026-12-28T12:14:17.330Z",
         "stages": {
           "runtime": {
             "pass": true,
@@ -1035,7 +1035,7 @@
           },
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:08:53.009Z"
+            "at": "2026-12-28T12:14:17.330Z"
           }
         }
       }
@@ -1048,7 +1048,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:18:51.944Z",
+      "verifiedAt": "2026-12-28T12:27:46.184Z",
       "driftRisk": "medium",
       "note": "NeoForge 21.6.20-beta（BMCLAPI 镜像官方 maven-metadata 核实，2026-10；该线无 GA 构建，最新即 -beta）；ModDevGradle 2.0.147。真机验证未完成，registeredButInactive，向导标「待验证」",
       "templatePin": {
@@ -1061,11 +1061,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:18:51.944Z",
+        "lastVerifiedAt": "2026-12-28T12:27:46.184Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:18:51.944Z"
+            "at": "2026-12-28T12:27:46.184Z"
           }
         }
       }
@@ -1078,7 +1078,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:19:43.019Z",
+      "verifiedAt": "2026-12-28T12:28:53.193Z",
       "driftRisk": "medium",
       "note": "NeoForge 21.7.25-beta（BMCLAPI 镜像官方 maven-metadata 核实，2026-10；该线无 GA 构建，最新即 -beta）；ModDevGradle 2.0.147。真机验证未完成，registeredButInactive，向导标「待验证」",
       "templatePin": {
@@ -1091,11 +1091,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:19:43.019Z",
+        "lastVerifiedAt": "2026-12-28T12:28:53.193Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:19:43.019Z"
+            "at": "2026-12-28T12:28:53.193Z"
           }
         }
       }
@@ -1108,7 +1108,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:20:27.595Z",
+      "verifiedAt": "2026-12-28T12:29:54.105Z",
       "driftRisk": "medium",
       "note": "NeoForge 21.8.54（BMCLAPI 镜像官方 maven-metadata 核实，2026-10）；ModDevGradle 2.0.147。真机验证未完成，registeredButInactive，向导标「待验证」",
       "templatePin": {
@@ -1121,11 +1121,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:20:27.595Z",
+        "lastVerifiedAt": "2026-12-28T12:29:54.105Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:20:27.595Z"
+            "at": "2026-12-28T12:29:54.105Z"
           }
         }
       }
@@ -1138,7 +1138,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:21:20.120Z",
+      "verifiedAt": "2026-12-28T12:31:02.486Z",
       "driftRisk": "medium",
       "note": "NeoForge 21.9.16-beta（BMCLAPI 镜像官方 maven-metadata 核实，2026-10；该线无 GA 构建，最新即 -beta）；ModDevGradle 2.0.147。真机验证未完成，registeredButInactive，向导标「待验证」",
       "templatePin": {
@@ -1151,11 +1151,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:21:20.120Z",
+        "lastVerifiedAt": "2026-12-28T12:31:02.486Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:21:20.120Z"
+            "at": "2026-12-28T12:31:02.486Z"
           }
         }
       }
@@ -1168,7 +1168,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:22:05.986Z",
+      "verifiedAt": "2026-12-28T12:32:05.581Z",
       "driftRisk": "medium",
       "note": "NeoForge 21.10.64（BMCLAPI 镜像官方 maven-metadata 核实，2026-10）；ModDevGradle 2.0.147。真机验证未完成，registeredButInactive，向导标「待验证」",
       "templatePin": {
@@ -1181,11 +1181,11 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:22:05.986Z",
+        "lastVerifiedAt": "2026-12-28T12:32:05.581Z",
         "stages": {
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:22:05.986Z"
+            "at": "2026-12-28T12:32:05.581Z"
           }
         }
       }
@@ -1198,7 +1198,7 @@
       "mapping": "mojang_official",
       "jdk": 21,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:22:20.697Z",
+      "verifiedAt": "2026-12-28T12:32:24.694Z",
       "driftRisk": "medium",
       "note": "NeoForge 21.11.45（BMCLAPI 镜像官方 maven-metadata 核实，2026-10）；ModDevGradle 2.0.147。真机验证未完成，registeredButInactive，向导标「待验证」",
       "templatePin": {
@@ -1211,7 +1211,7 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:22:20.697Z",
+        "lastVerifiedAt": "2026-12-28T12:32:24.694Z",
         "stages": {
           "runtime": {
             "pass": true,
@@ -1224,7 +1224,7 @@
           },
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:22:20.697Z"
+            "at": "2026-12-28T12:32:24.694Z"
           }
         }
       }
@@ -1237,7 +1237,7 @@
       "mapping": "mojang_official",
       "jdk": 25,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:09:06.311Z",
+      "verifiedAt": "2026-12-28T12:14:34.529Z",
       "driftRisk": "medium",
       "note": "26.3（2026-10 接入）：Fabric 发布当天（2026-09-15）即提供稳定版，推荐 loader 0.19.5；fabric-api 0.162.0+26.3 / loom 1.18-SNAPSHOT（官方插件 id net.fabricmc.fabric-loom，勿写 1.18.4）/ Gradle 9.7.1 / JDK 25。26.x Yarn 无构建（meta count=0），无 mappings 行，Loom 默认 Mojang 官方映射（Identifier.fromNamespaceAndPath，import net.minecraft.resources.Identifier；注册走 BuiltInRegistries + Properties.setId(ResourceKey)）。官方 fabric-example-mod 26.3 分支一手核实，registeredButInactive，真机验证待补",
       "templatePin": {
@@ -1251,7 +1251,7 @@
         "templateCount": 6,
         "verifiedCount": 6,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:09:06.311Z",
+        "lastVerifiedAt": "2026-12-28T12:14:34.529Z",
         "stages": {
           "runtime": {
             "pass": true,
@@ -1264,7 +1264,7 @@
           },
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:09:06.311Z"
+            "at": "2026-12-28T12:14:34.529Z"
           }
         }
       }
@@ -1277,7 +1277,7 @@
       "mapping": "mojang_official",
       "jdk": 25,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:13:37.485Z",
+      "verifiedAt": "2026-12-28T12:20:59.747Z",
       "driftRisk": "medium",
       "note": "26.3（2026-10 接入）：Forge 66.0.x 已结束测试，66.0.11 为官方最新正式版（2026-09-30 起 66.0.9 GA）。ForgeGradle [7.0.17,8) mavenizer 体系（implementation minecraft.dependency(...) + annotationProcessor eventbus-validator:7.0.6，无 mappings channel）/ Gradle 9.7.1 / JDK 25；pack.mcmeta 仅 min_format/max_format=121；主类构造器注入 FMLJavaModLoadingContext + ModBusGroup；方块/物品 Properties 强制 setId(DeferredRegister.key(...))。官方 forge-26.3-66.0.11 MDK 逐文件核实，registeredButInactive，真机验证待补",
       "templatePin": {
@@ -1290,7 +1290,7 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:13:37.485Z",
+        "lastVerifiedAt": "2026-12-28T12:20:59.747Z",
         "stages": {
           "load": {
             "pass": true,
@@ -1298,7 +1298,7 @@
           },
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:13:37.485Z"
+            "at": "2026-12-28T12:20:59.747Z"
           }
         }
       }
@@ -1311,7 +1311,7 @@
       "mapping": "mojang_official",
       "jdk": 25,
       "health": "green",
-      "verifiedAt": "2026-12-21T11:22:34.938Z",
+      "verifiedAt": "2026-12-28T12:32:43.081Z",
       "driftRisk": "high",
       "note": "NeoForge 26.3 已转正（maven 26.3.0.76 起去除 -beta 后缀，当前 26.3.0.101），矩阵解除 beta 禁用，组合可由脚手架/整合包/CI/探针选用；ModDevGradle 取全矩阵统一 2.0.147、Gradle 取 26.3 线通用 9.7.1（与 fabric/forge 26.3 一致），真机构建验证待补",
       "templatePin": {
@@ -1324,7 +1324,7 @@
         "templateCount": 5,
         "verifiedCount": 5,
         "passRate": 100,
-        "lastVerifiedAt": "2026-12-21T11:22:34.938Z",
+        "lastVerifiedAt": "2026-12-28T12:32:43.081Z",
         "stages": {
           "runtime": {
             "pass": true,
@@ -1337,7 +1337,7 @@
           },
           "compile": {
             "pass": true,
-            "at": "2026-12-21T11:22:34.938Z"
+            "at": "2026-12-28T12:32:43.081Z"
           }
         }
       }
