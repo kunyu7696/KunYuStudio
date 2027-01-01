@@ -201,7 +201,7 @@
           },
           "load": {
             "pass": true,
-            "at": "2026-12-31T12:14:05.005Z"
+            "at": "2027-01-01T12:43:47.514Z"
           },
           "compile": {
             "pass": true,
@@ -397,7 +397,7 @@
         "stages": {
           "load": {
             "pass": true,
-            "at": "2026-12-31T12:15:01.183Z"
+            "at": "2027-01-01T12:44:35.608Z"
           },
           "compile": {
             "pass": true,
@@ -519,8 +519,9 @@
             "note": "已进入世界并截图：.dev-userdata/client-gate/forge-1.20.1.png"
           },
           "load": {
-            "pass": true,
-            "at": "2026-12-31T12:19:21.449Z"
+            "pass": false,
+            "at": "2027-01-01T12:46:11.015Z",
+            "note": "服务器提前退出（exit=1）"
           },
           "compile": {
             "pass": true,
@@ -583,8 +584,9 @@
         "lastVerifiedAt": "2026-12-28T12:20:33.740Z",
         "stages": {
           "load": {
-            "pass": true,
-            "at": "2026-12-31T12:20:10.820Z"
+            "pass": false,
+            "at": "2027-01-01T12:46:20.289Z",
+            "note": "服务器提前退出（exit=1）"
           },
           "compile": {
             "pass": true,
@@ -618,7 +620,7 @@
         "stages": {
           "load": {
             "pass": true,
-            "at": "2026-12-31T12:23:53.986Z"
+            "at": "2027-01-01T12:49:46.837Z"
           },
           "compile": {
             "pass": true,
@@ -682,7 +684,7 @@
         "stages": {
           "load": {
             "pass": true,
-            "at": "2026-12-31T12:24:33.622Z"
+            "at": "2027-01-01T12:50:17.794Z"
           },
           "compile": {
             "pass": true,
@@ -1031,7 +1033,7 @@
           },
           "load": {
             "pass": true,
-            "at": "2026-12-31T12:16:19.444Z"
+            "at": "2027-01-01T12:45:15.310Z"
           },
           "compile": {
             "pass": true,
@@ -1220,7 +1222,7 @@
           },
           "load": {
             "pass": true,
-            "at": "2026-12-31T12:25:13.955Z"
+            "at": "2027-01-01T12:50:57.377Z"
           },
           "compile": {
             "pass": true,
@@ -1260,7 +1262,7 @@
           },
           "load": {
             "pass": true,
-            "at": "2026-12-31T12:17:04.628Z"
+            "at": "2027-01-01T12:45:42.261Z"
           },
           "compile": {
             "pass": true,
@@ -1294,7 +1296,7 @@
         "stages": {
           "load": {
             "pass": true,
-            "at": "2026-12-31T12:23:09.116Z"
+            "at": "2027-01-01T12:49:05.420Z"
           },
           "compile": {
             "pass": true,
@@ -1333,7 +1335,7 @@
           },
           "load": {
             "pass": true,
-            "at": "2026-12-31T12:25:52.880Z"
+            "at": "2027-01-01T12:51:29.479Z"
           },
           "compile": {
             "pass": true,
